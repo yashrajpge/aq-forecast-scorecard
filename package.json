@@ -1,0 +1,13 @@
+{
+  "name": "aq-forecast-scorecard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Forecast skill and exceedance verification in SQL, over the OpenAQ open-data archive",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "dashboard": "node bin/build-dashboard.mjs --db aq.sqlite --out dashboard.html --parameter pm25"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
